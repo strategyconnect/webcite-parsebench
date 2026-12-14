@@ -2,6 +2,10 @@
 
 Every Webcite run and re-score of ParseBench 2 recorded in this repository.
 
+## 2026-12-14
+
+- Checkbox scores (`avg_forms_v2_checkboxes`) for six parsers from published outputs, on the forms and fillable forms subsets, under `checkbox-scores/` (see its README).
+
 ## 2026-11-25
 
 - Repository published. Re-score of the published outputs (discussion 14, revision `906642365c`) with ParseBench `c21adae` plus the adapter, dataset `f0757ac9`: 91.68 overall against the published 91.74 (text 91.23 against 91.43, formatting 92.53 against 92.69, the other four dimensions identical). Within the ±0.5 point tolerance.

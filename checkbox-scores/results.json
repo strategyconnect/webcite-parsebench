@@ -1,0 +1,19 @@
+{
+  "metric": "avg_forms_v2_checkboxes",
+  "scored": "2026-12-14",
+  "harness": "ParseBench c21adae59f7f2ef3e8690387a0413a2e4d274486 with adapter/webcite-at-c21adae.patch",
+  "dataset": "llamaindex/ParseBench-2@f0757ac998ef9eb9c3c346ef170fee175b6a7d75",
+  "outputs": {
+    "webcite": "llamaindex/ParseBench-2-results@906642365c8dbf0895ac7f866a3685910d6891c4",
+    "others": "llamaindex/ParseBench-2-results@923c14a06e91b2d64a36e017c8e002ac65de0a07"
+  },
+  "rows": [
+    {"system": "Webcite", "pipeline": "webcite", "forms": 95.70, "fillable_forms": 98.74},
+    {"system": "LlamaParse (Agentic Plus)", "pipeline": "llamaparse_agentic_plus", "forms": 94.62, "fillable_forms": 98.64},
+    {"system": "Extend (Parse 2)", "pipeline": "extend_parse_2", "forms": 93.79, "fillable_forms": 98.13},
+    {"system": "Reducto (r-1)", "pipeline": "reducto_r1", "forms": 93.35, "fillable_forms": 98.49},
+    {"system": "Datalab (Accurate)", "pipeline": "datalab_accurate", "forms": 91.92, "fillable_forms": 98.39},
+    {"system": "PaddleOCR-VL 1.6", "pipeline": "paddleocr_vl_1_6_pipeline", "forms": 82.90, "fillable_forms": 93.91}
+  ],
+  "documents": {"forms": 500, "fillable_forms": 100}
+}
