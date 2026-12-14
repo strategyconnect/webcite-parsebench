@@ -4,7 +4,7 @@ Every Webcite run and re-score of ParseBench 2 recorded in this repository.
 
 ## 2026-12-14
 
-- Checkbox scores (`avg_forms_v2_checkboxes`) for six parsers from published outputs, on the forms and fillable forms subsets, under `checkbox-scores/` (see its README). Webcite's outputs from discussion 14 reproduce the checkbox scores of the 18 November run.
+- Checkbox scores (`avg_forms_v2_checkboxes`) for six parsers from published outputs, on the forms and fillable forms subsets, under `checkbox-scores/` (see its README).
 
 ## 2026-11-25
 
